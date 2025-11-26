@@ -71,11 +71,10 @@ from qgis.core import (
     edit
 )
 
-TRIMBLE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "fertilizaciontrimble"))
-if TRIMBLE_DIR not in sys.path:
-    sys.path.append(TRIMBLE_DIR)
+# Ruta interna para las utilidades Trimble (mismo paquete del plugin)
+TRIMBLE_DIR = os.path.join(os.path.dirname(__file__), "trimble")
 
-from fertilizaciontrimble.FertilizacionTrimble import FertilizacionTrimble
+from .trimble.FertilizacionTrimble import FertilizacionTrimble
 
 class Fertilizacion:
     def __init__(self, iface):
