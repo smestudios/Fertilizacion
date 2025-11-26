@@ -37,16 +37,16 @@ from statistics import quantiles
 import processing
 
 class FertilizacionTrimble:
-    def __init__(self, iface):
+    def __init__(self, iface, carpeta_calidad=None, maestro_path=None):
         self.iface = iface
         self.plugin_dir = os.path.dirname(__file__)
-        
-        self.carpeta_calidad = os.path.join(self.plugin_dir, "CalidadFertilizacion")
+
+        self.carpeta_calidad = carpeta_calidad or os.path.join(self.plugin_dir, "CalidadFertilizacion")
         os.makedirs(self.carpeta_calidad, exist_ok=True)
 
-        self.ruta_maestro = os.path.join(
+        self.ruta_maestro = maestro_path or os.path.join(
             self.carpeta_calidad,
-            "Maestro_fertilizacion_Trimble.csv"
+            "Maestro_fertilizacion.csv"
         )
 
     def initGui(self):

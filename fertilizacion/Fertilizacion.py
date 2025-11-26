@@ -22,6 +22,7 @@
  ***************************************************************************/
 """
 import os
+import sys
 import csv
 import tempfile
 from datetime import datetime
@@ -70,6 +71,12 @@ from qgis.core import (
     edit
 )
 
+TRIMBLE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "fertilizaciontrimble"))
+if TRIMBLE_DIR not in sys.path:
+    sys.path.append(TRIMBLE_DIR)
+
+from fertilizaciontrimble.FertilizacionTrimble import FertilizacionTrimble
+
 class Fertilizacion:
     def __init__(self, iface):
         self.iface = iface
@@ -78,6 +85,16 @@ class Fertilizacion:
         self.menu = self.tr(u'&Fertilización Verion - Calidad de Aplicación')
         super().__init__()
         self.iface = iface
+
+        self.carpeta_calidad = os.path.join(self.plugin_dir, "CalidadFertilizacion")
+        os.makedirs(self.carpeta_calidad, exist_ok=True)
+        self.directorio_salida = self.carpeta_calidad
+        self.ruta_maestro = os.path.join(self.carpeta_calidad, "Maestro_fertilizacion.csv")
+        self.trimble_plugin = FertilizacionTrimble(
+            iface,
+            carpeta_calidad=self.carpeta_calidad,
+            maestro_path=self.ruta_maestro,
+        )
 
         # Diccionario de configuración por entorno
         self.config_entornos = {
@@ -99,8 +116,6 @@ class Fertilizacion:
 
         self.config = None  # Esto se definirá después
         self.actions = []
-
-        self.directorio_salida = r"C:\Users\HomeCS\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins\fertilizacion\CalidadFertilizacion"
 
     def tr(self, message):
         return QCoreApplication.translate('Fertilizacion', message)
@@ -128,6 +143,14 @@ class Fertilizacion:
             self.iface.removeToolBarIcon(action)
 
     def run(self):
+        proveedor, ok = QInputDialog.getItem(None, "Proveedor", "Selecciona el tipo de equipo:", ["Verion", "Trimble"], editable=False)
+        if not ok:
+            return
+
+        if proveedor == "Trimble":
+            self.trimble_plugin.menu_opciones()
+            return
+
         entorno, ok = QInputDialog.getItem(None, "Ingenio", "Selecciona el entorno del ingenio:", ["Mayaguez", "Sancarlos"], editable=False)
         if not ok:
             return
@@ -322,8 +345,7 @@ class Fertilizacion:
                 "Tipo": "Verion"
             }
 
-            ruta_csv_maestro = os.path.join(self.directorio_salida, "Maestro_fertilizacion_Verion.csv")
-            self.actualizar_csv_maestro(ruta_csv_maestro, fila_csv)
+            self.actualizar_csv_maestro(self.ruta_maestro, fila_csv)
 
     def obtener_capa_suertes(self, entorno):
         from qgis.core import QgsVectorLayer, QgsCoordinateReferenceSystem, QgsProject
