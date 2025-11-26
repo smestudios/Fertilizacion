@@ -1,0 +1,49 @@
+Producto,HDASTE,Hacienda,Suerte,Zona,Área de la suerte (ha),Área aplicada (ha),Dosis teórica promedio,Dosis real promedio,Cantidad producto aplicado (kg),Dosis mínima registrada,Dosis máxima registrada,% Subaplicado,% Óptimo,% Sobreaplicado,Operario,Abonadora,Tractor,Tipo
+Producto 1,CP07U,COLORADA,07U,N,16.42,15.83,399.62,402.21,6365.55,0.0,805.9,3.97,85.21,10.82,Andres Pedroza,AB02,TM95,Verion
+Producto 2,CP07U,COLORADA,07U,N,16.42,15.83,100.0,104.55,1654.62,0.0,209.4,0.42,89.62,9.96,Andres Pedroza,AB02,TM95,Verion
+Producto 3,CP07U,COLORADA,07U,N,16.42,15.83,50.0,54.06,855.55,0.0,108.4,3.46,82.22,14.32,Andres Pedroza,AB02,TM95,Verion
+Producto 1,060002A,Galicia Rivera,002A,CV3,4.21,7.86,248.55,240.17,1888.33,0.0,494.5,10.53,82.74,6.73,Contratista,Contratista,Contratista,Verion
+Producto 2,060002A,Galicia Rivera,002A,CV3,4.21,7.86,249.0,243.5,1914.47,0.0,500.6,9.8,79.57,10.64,Contratista,Contratista,Contratista,Verion
+Producto 3,060002A,Galicia Rivera,002A,CV3,4.21,7.86,146.0,142.33,1119.02,0.0,293.9,4.33,90.23,5.43,Contratista,Contratista,Contratista,Verion
+Producto 1,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,4.97,192.7,190.58,947.95,0.0,384.1,5.32,90.91,3.77,Contratista,Contratista,Contratista,Verion
+Producto 2,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,4.97,165.0,164.91,820.25,0.0,332.9,1.71,90.16,8.14,Contratista,Contratista,Contratista,Verion
+Producto 3,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,4.97,165.0,166.13,826.34,0.0,333.8,0.88,89.07,10.06,Contratista,Contratista,Contratista,Verion
+Producto 1,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,3.82,193.71,192.55,734.87,0.0,385.8,6.93,87.69,5.38,Contratista,Contratista,Contratista,Verion
+Producto 2,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,3.82,165.0,165.75,632.56,0.0,333.8,1.9,91.39,6.71,Contratista,Contratista,Contratista,Verion
+Producto 3,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,3.82,165.0,165.64,632.18,0.0,334.6,3.58,87.52,8.9,Contratista,Contratista,Contratista,Verion
+Producto 1,060002A,Galicia Rivera,002A,CV3,4.21,7.65,249.45,245.75,1879.58,0.0,500.7,7.44,84.87,7.68,Contratista,Contratista,Contratista,Verion
+Producto 2,060002A,Galicia Rivera,002A,CV3,4.21,7.65,250.0,247.35,1891.78,0.0,458.6,8.44,80.85,10.71,Contratista,Contratista,Contratista,Verion
+Producto 3,060002A,Galicia Rivera,002A,CV3,4.21,7.65,146.0,144.97,1108.8,0.0,294.6,3.28,89.78,6.94,Contratista,Contratista,Contratista,Verion
+Producto 1,060002A,Galicia Rivera,002A,CV3,4.21,15.51,248.96,242.71,3764.63,0.0,500.7,9.01,83.79,7.2,Contratista,Contratista,Contratista,Verion
+Producto 2,060002A,Galicia Rivera,002A,CV3,4.21,15.51,249.45,245.25,3804.0,0.0,500.6,9.13,80.2,10.67,Contratista,Contratista,Contratista,Verion
+Producto 3,060002A,Galicia Rivera,002A,CV3,4.21,15.51,146.0,143.53,2226.27,0.0,294.6,3.81,90.01,6.18,Contratista,Contratista,Contratista,Verion
+Producto 1,060002A,Galicia Rivera,002A,CV3,4.21,15.51,248.96,242.71,3764.63,0.0,500.7,9.01,83.79,7.2,Contratista,Contratista,Contratista,Verion
+Producto 2,060002A,Galicia Rivera,002A,CV3,4.21,15.51,249.45,245.25,3804.0,0.0,500.6,9.13,80.2,10.67,Contratista,Contratista,Contratista,Verion
+Producto 3,060002A,Galicia Rivera,002A,CV3,4.21,15.51,146.0,143.53,2226.27,0.0,294.6,3.81,90.01,6.18,Contratista,Contratista,Contratista,Verion
+Producto 1,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,8.79,193.17,191.5,1683.38,0.0,385.8,6.01,89.52,4.47,Contratista,Contratista,Contratista,Verion
+Producto 2,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,8.79,165.0,165.3,1453.05,0.0,333.8,1.79,90.69,7.52,Contratista,Contratista,Contratista,Verion
+Producto 3,1650010,El Trébol (A. Domínguez),0010,CV1,38.67,8.79,165.0,165.91,1458.38,0.0,334.6,2.05,88.4,9.55,Contratista,Contratista,Contratista,Verion
+Producto 1,0080300,La Linda,0300,1,24.59,0,164.62,160.09,0.0,0.01,248.29,0,0,0,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0,98.63,95.39,0.0,0.01,158.34,0,0,0,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0,98.63,92.62,0.0,0.21,204.47,0,0,0,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble
+Producto 1,0080300,La Linda,0300,1,24.59,0.0,164.62,160.09,0.0,0.01,248.29,19.07,77.44,3.49,Contratista,Contratista,Contratista,Trimble
+Producto 2,0080300,La Linda,0300,1,24.59,0.0,98.63,95.39,0.0,0.01,158.34,19.51,74.98,5.51,Contratista,Contratista,Contratista,Trimble
+Producto 3,0080300,La Linda,0300,1,24.59,0.0,98.63,92.62,0.0,0.21,204.47,26.47,70.39,3.14,Contratista,Contratista,Contratista,Trimble

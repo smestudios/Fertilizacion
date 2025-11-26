@@ -1,0 +1,8 @@
+Producto,HDASTE,Hacienda,Suerte,Zona,Área de la suerte (ha),Área aplicada (ha),Dosis teórica promedio,Dosis real promedio,Cantidad producto aplicado (kg),Dosis mínima registrada,Dosis máxima registrada,% Subaplicado,% Óptimo,% Sobreaplicado,Operario,Abonadora,Tractor,Tipo
+Producto 1,4250001,La Frontera,0001,CV3,23.86,22.68,285.39,277.1,6285.25,0.0,575.9,7.61,81.2,11.19,Jaime Upegui,AB02,HC04,Trimble
+Producto 2,4250001,La Frontera,0001,CV3,23.86,22.68,173.67,173.75,3941.06,0.0,281.0,5.69,80.59,13.72,Jaime Upegui,AB02,HC04,Trimble
+Producto 3,4250001,La Frontera,0001,CV3,23.86,22.68,109.82,104.25,2364.52,0.0,210.8,9.93,77.32,12.75,Jaime Upegui,AB02,HC04,Trimble
+Producto 1,4250001,La Frontera,0001,CV3,23.86,22.68,285.39,277.1,6285.25,0.0,575.9,7.61,81.2,11.19,Jaime Upegui,AB02,HC04,Trimble
+Producto 2,4250001,La Frontera,0001,CV3,23.86,22.68,173.67,173.75,3941.06,0.0,281.0,5.69,80.59,13.72,Jaime Upegui,AB02,HC04,Trimble
+Producto 3,4250001,La Frontera,0001,CV3,23.86,22.68,109.82,104.25,2364.52,0.0,210.8,9.93,77.32,12.75,Jaime Upegui,AB02,HC04,Trimble
+Producto 1,0320301,Arauca,0301,4,23.66,22.69,250.0,248.48,5637.56,0.0,495.7,11.27,87.58,1.16,Jaime Upegui,AB02,HC04,Trimble
